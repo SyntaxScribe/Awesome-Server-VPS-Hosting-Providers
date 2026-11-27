@@ -116,6 +116,7 @@
 - **[Feral Hosting](https://www.feralhosting.com)** – Niche dev community favorite; seedbox-oriented Linux boxes.
 - **[1Gbits VPS](https://1gbits.com/buy-vps-hosting/)** – Global Linux/Windows VPS with fast activation and many locations; fair pricing and crypto payments available.
 - **[MonoVM VPS](https://monovm.com/vps-server/)** – KVM-based Linux/Windows VPS and RDP; worldwide locations; flexible billing including crypto.
+- **[PhantomVPS](https://phantomvps.com)** – VPS and dedicated servers paid in crypto; sign up with an email or just a user ID, no ID documents.
 
 ---
 
