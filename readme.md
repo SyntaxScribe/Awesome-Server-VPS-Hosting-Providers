@@ -116,6 +116,7 @@
 - **[Feral Hosting](https://www.feralhosting.com)** – Niche dev community favorite; seedbox-oriented Linux boxes.
 - **[1Gbits VPS](https://1gbits.com/buy-vps-hosting/)** – Global Linux/Windows VPS with fast activation and many locations; fair pricing and crypto payments available.
 - **[MonoVM VPS](https://monovm.com/vps-server/)** – KVM-based Linux/Windows VPS and RDP; worldwide locations; flexible billing including crypto.
+- **[FlashRDP](https://flashrdp.com)** – KVM Windows and Linux VPS with full Administrator or root access in Phoenix (NVMe) and Paris; from $11.99/mo; card or crypto payment.
 
 ---
 
