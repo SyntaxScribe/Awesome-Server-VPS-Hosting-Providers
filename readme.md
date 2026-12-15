@@ -54,6 +54,7 @@
 - **[OVH GAME](https://www.ovhcloud.com/en/bare-metal/game/)** – Game-optimized dedicated with special anti-DDoS profiles.
 - **[1Gbits Dedicated](https://1gbits.com/buy-dedicated-server/)** – Global dedicated servers with rapid provisioning, unmetered bandwidth options, and many OS templates; crypto-friendly billing.
 - **[MonoVM Dedicated](https://monovm.com/dedicated-server/)** – Worldwide dedicated servers with instant setup options, solid network, and flexible configurations; business- and developer-friendly pricing.
+- **[CubePath](https://cubepath.com)** – Dedicated servers in Barcelona (Templus Tier III, DE-CIX), Houston and Miami; instant deploy and anti-DDoS included.
 
 ---
 
@@ -116,6 +117,7 @@
 - **[Feral Hosting](https://www.feralhosting.com)** – Niche dev community favorite; seedbox-oriented Linux boxes.
 - **[1Gbits VPS](https://1gbits.com/buy-vps-hosting/)** – Global Linux/Windows VPS with fast activation and many locations; fair pricing and crypto payments available.
 - **[MonoVM VPS](https://monovm.com/vps-server/)** – KVM-based Linux/Windows VPS and RDP; worldwide locations; flexible billing including crypto.
+- **[CubePath](https://cubepath.com)** – Hourly-billed VPS from $0.0076/h with a monthly cap; Barcelona, Miami, Houston and Ashburn (Virginia) locations.
 
 ---
 
@@ -185,6 +187,7 @@
 - **[Cherry Servers](https://www.cherryservers.com)** (LT) – Bare metal; dev-centric.
 - **[IONOS](https://www.ionos.com)** (DE/EU/US) – VPS/dedicated; SMB-friendly.
 - **[UpCloud](https://upcloud.com)** (FI/EU/US/APAC) – High I/O; multiple EU POPs.
+- **[CubePath](https://cubepath.com)** (ES) – Barcelona-based provider of VPS and bare metal; Spanish-language support.
 
 ### North America
 - **[Hivelocity](https://www.hivelocity.net)** – Dedicated across many US cities.
