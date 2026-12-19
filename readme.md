@@ -154,6 +154,7 @@
 ### Game & DDoS-Focused
 - **[OVH GAME Dedicated](https://www.ovhcloud.com/en/bare-metal/game/)** – Game-tuned anti-DDoS; gamer communities love it.
 - **[Path.net](https://path.net)** – Anycast DDoS mitigation + bare metal/PoPs; critical workloads.
+- **[PepeHost](https://pepehost.eu/en/)** (PL) – Managed Minecraft server hosting on Ryzen 9 9950X in Warsaw behind OVH Anti-DDoS (17+ Tbit/s), weekly billing and a free 7-day test server.
 - **[Psychz Networks](https://www.psychz.net)** – DDoS-protected dedicated/VPS; peering in gamer hubs.
 - **[Voxility (via partners)](https://www.voxility.com)** – Big DDoS capacity; widely used via resellers/providers.
 
