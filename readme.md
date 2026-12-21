@@ -34,6 +34,7 @@
 - **[Hivelocity](https://www.hivelocity.net)** – Premium dedicated; strong hardware options and support; many locations.
 - **[Leaseweb](https://www.leaseweb.com)** – Global backbone; from budget to enterprise configs; good peering.
 - **[Scaleway Dedibox](https://www.scaleway.com/en/dedicated-servers/)** – Solid EU dedicated; interesting line-up incl. ARM history.
+- **[ServerExpress](https://server.express/dedicated/)** – Dual-Xeon dedicated servers in the Netherlands with 10–20 Gbit ports, plus Amsterdam cloud VPS, on its own network (AS203861); extra IPv4 and /29–/24 blocks; crypto accepted.
 - **[Servers.com](https://www.servers.com)** – Performance-oriented dedicated; private networking; multiple regions.
 - **[PhoenixNAP Bare Metal Cloud](https://phoenixnap.com/bare-metal-cloud)** – API-driven bare metal; good support; US/EU.
 - **[Vultr Bare Metal](https://www.vultr.com/bare-metal/)** – Hourly/monthly bare metal with simple UI and many POPs.
