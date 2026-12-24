@@ -136,6 +136,7 @@
 ## Niche / Specialty Providers
 
 ### GPU Cloud
+- **[Apidly Cloud](https://apidly.com)** – Managed GPU servers billed by the second, with ComfyUI, vLLM and Jupyter templates, a REST API, CLI and MCP server.
 - **[Lambda Cloud](https://lambdalabs.com/cloud)** – NVIDIA GPUs for AI training; easy Jupyter workflows.
 - **[CoreWeave](https://www.coreweave.com)** – Specialized large-scale GPU cloud; fast interconnect; popular for AI/VFX.
 - **[RunPod](https://www.runpod.io)** – Developer-friendly GPU instances; serverless pods; community templates.
