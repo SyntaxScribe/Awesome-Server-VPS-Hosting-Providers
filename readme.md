@@ -95,6 +95,7 @@
 - **[Time4VPS](https://www.time4vps.com)** – Storage VPS steals; Lithuania DC; great for backups.
 - **[HostHatch](https://hosthatch.com)** – Strong storage/VDS offerings; good network; popular with power users.
 - **[MivoCloud](https://www.mivocloud.com)** – Moldova-based; affordable; decent EU latency; simple panel.
+- **[MOTSELL](https://motsell.com/en/vps-vds)** - Unmanaged KVM NVMe VPS in Finland and Germany with prepaid 1-12 month terms and public JSON catalog.
 - **[LunaNode](https://www.lunanode.com)** – Canada; hourly billing; feature-rich (load balancers, snapshots).
 - **[Webdock](https://webdock.io)** – Denmark; developer-friendly VPS; green energy focus; great UI.
 - **[Aruba Cloud Smart VPS](https://www.arubacloud.com/virtual-private-server/)** – Italy/EU; rock-bottom intro pricing.
@@ -184,6 +185,7 @@
 - **[France Nuage](https://france-nuage.fr)** (FR) – Sovereign open-source cloud; managed apps (Grafana, Matomo, Odoo) and S3 storage; 100% hosted in France.
 - **[Cherry Servers](https://www.cherryservers.com)** (LT) – Bare metal; dev-centric.
 - **[IONOS](https://www.ionos.com)** (DE/EU/US) – VPS/dedicated; SMB-friendly.
+- **[MOTSELL](https://motsell.com/en/vps-vds)** (FI/DE) - Prepaid KVM NVMe VPS in Helsinki and Nuremberg/Falkenstein with transparent USD pricing.
 - **[UpCloud](https://upcloud.com)** (FI/EU/US/APAC) – High I/O; multiple EU POPs.
 
 ### North America
